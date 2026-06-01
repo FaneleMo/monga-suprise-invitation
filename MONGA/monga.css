@@ -1,0 +1,58 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family: "Lobster Two", sans-serif;
+font-weight: 600;
+font-style: normal;
+font-size: 15px;
+background:linear-gradient(135deg, hsl(342, 80%, 27%),#0daca4);
+height:100vh;overflow:hidden;
+display:flex;justify-content:center;align-items:center;
+color:#312525;
+}
+.heart{
+position:absolute;
+font-size:20px;
+animation:float 10s linear infinite;
+opacity:.5;
+}
+@keyframes float{
+from{transform:translateY(100vh)}
+to{transform:translateY(-120px)}
+}
+.card{
+width:min(92%,700px);
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(12px);
+padding:30px;
+border-radius:24px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+h1{margin-bottom:15px}
+p{
+    line-height:1.6;
+    margin:15px 0;
+
+}
+button{
+padding:12px 18px;border:none;border-radius:14px;
+margin:8px;cursor:pointer;font-size:16px;
+background:#cf9494;color:#af0b3dd3;font-weight:bold;
+font-family: "Lobster Two", sans-serif;
+font-weight: 700;
+font-style: normal
+}
+.option{display:block;width:100%}
+.screen{display:none}
+.active{display:block;animation:fade .5s}
+@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.progress{
+height:8px;background:rgba(255,255,255,.25);
+border-radius:20px;margin-bottom:18px;overflow:hidden;
+}
+.bar{height:100%;width:0;background:white;transition:.4s}
+#nothingBtn{position:relative}
+#confetti{
+position:fixed;inset:0;pointer-events:none;display:none;
+}
+.note{text-align:left}
